@@ -7,6 +7,15 @@ This project implements a **hybrid glaucoma detection system** using **fundus re
 It combines **classical medical image processing (Cup-to-Disc Ratio)** with **deep learning (Inception V3)** and **explainable AI (Grad-CAM)** to provide accurate and interpretable glaucoma detection.
 
 ---
+## 📊 Dataset Used
+
+This project uses the **ACRIMA (Aging, Chronic and Risk Investigation of Medical Images for Glaucoma)** dataset, which contains high-quality fundus retinal images labeled as **Glaucoma** and **Normal**.
+
+🔗 **Dataset Link:**  
+https://www.kaggle.com/datasets/andrewmvd/glaucoma-datasets
+
+The dataset is organized into training and testing folders and is widely used in glaucoma detection research.
+
 
 ## 📌 Project Motivation
 
